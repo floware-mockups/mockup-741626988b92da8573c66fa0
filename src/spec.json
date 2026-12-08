@@ -1,0 +1,271 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici con andamento per struttura e stato delle verifiche.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "quadro-energetico",
+      "title": "Quadro energetico",
+      "description": "Andamento mensile dei consumi e riepilogo degli edifici monitorati.",
+      "metrics": [
+        {
+          "label": "Consumo del mese",
+          "value": "12.480 kWh"
+        },
+        {
+          "label": "Variazione sul mese precedente",
+          "value": "−4,2%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Verifiche da completare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "05/2025",
+          "1.840 kWh",
+          "−3,1%",
+          "Regolare"
+        ],
+        [
+          "Scuola Nubi",
+          "05/2025",
+          "2.260 kWh",
+          "+1,8%",
+          "Da verificare"
+        ],
+        [
+          "Centro Vela",
+          "05/2025",
+          "1.120 kWh",
+          "−6,4%",
+          "Regolare"
+        ],
+        [
+          "Biblioteca Brina",
+          "05/2025",
+          "980 kWh",
+          "−2,0%",
+          "Regolare"
+        ],
+        [
+          "Palestra Rugiada",
+          "05/2025",
+          "1.760 kWh",
+          "+3,5%",
+          "Da verificare"
+        ],
+        [
+          "Casa Civica Zefiro",
+          "05/2025",
+          "1.430 kWh",
+          "−5,2%",
+          "Regolare"
+        ],
+        [
+          "Archivio Smeraldo",
+          "05/2025",
+          "1.090 kWh",
+          "−4,7%",
+          "Regolare"
+        ],
+        [
+          "Magazzino Alba",
+          "05/2025",
+          "2.000 kWh",
+          "−1,3%",
+          "Regolare"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Variazione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Confronto dei consumi registrati nei mesi recenti per individuare variazioni e tendenze.",
+      "metrics": [
+        {
+          "label": "Consumo nel periodo",
+          "value": "75.260 kWh"
+        },
+        {
+          "label": "Media mensile",
+          "value": "12.543 kWh"
+        },
+        {
+          "label": "Mesi registrati",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Consumo totale",
+        "Edificio con consumo maggiore",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/2024",
+          "13.210 kWh",
+          "Scuola Nubi",
+          "+2,4%",
+          "Regolare"
+        ],
+        [
+          "01/2025",
+          "12.940 kWh",
+          "Scuola Nubi",
+          "−2,0%",
+          "Regolare"
+        ],
+        [
+          "02/2025",
+          "12.360 kWh",
+          "Palazzo Lumo",
+          "−4,5%",
+          "Regolare"
+        ],
+        [
+          "03/2025",
+          "12.710 kWh",
+          "Scuola Nubi",
+          "+2,8%",
+          "Regolare"
+        ],
+        [
+          "04/2025",
+          "12.520 kWh",
+          "Palestra Rugiada",
+          "−1,5%",
+          "Regolare"
+        ],
+        [
+          "05/2025",
+          "11.520 kWh",
+          "Scuola Nubi",
+          "−8,0%",
+          "In aggiornamento"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Consumo totale",
+        "Edificio con consumo maggiore",
+        "Variazione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "edifici-monitorati",
+      "title": "Edifici monitorati",
+      "description": "Elenco delle strutture e dei relativi consumi recenti, con indicazione della fonte di rilevazione.",
+      "metrics": [
+        {
+          "label": "Strutture censite",
+          "value": "8"
+        },
+        {
+          "label": "Rilevazioni automatiche",
+          "value": "6"
+        },
+        {
+          "label": "Rilevazioni manuali",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Fonte rilevazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "1.840 kWh",
+          "Contatore digitale",
+          "Regolare"
+        ],
+        [
+          "Scuola Nubi",
+          "Scuola",
+          "2.260 kWh",
+          "Contatore digitale",
+          "Da verificare"
+        ],
+        [
+          "Centro Vela",
+          "Servizi",
+          "1.120 kWh",
+          "Contatore digitale",
+          "Regolare"
+        ],
+        [
+          "Biblioteca Brina",
+          "Cultura",
+          "980 kWh",
+          "Lettura manuale",
+          "Regolare"
+        ],
+        [
+          "Palestra Rugiada",
+          "Sport",
+          "1.760 kWh",
+          "Contatore digitale",
+          "Da verificare"
+        ],
+        [
+          "Casa Civica Zefiro",
+          "Uffici",
+          "1.430 kWh",
+          "Contatore digitale",
+          "Regolare"
+        ],
+        [
+          "Archivio Smeraldo",
+          "Deposito",
+          "1.090 kWh",
+          "Lettura manuale",
+          "Regolare"
+        ],
+        [
+          "Magazzino Alba",
+          "Deposito",
+          "2.000 kWh",
+          "Contatore digitale",
+          "Regolare"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Fonte rilevazione",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
